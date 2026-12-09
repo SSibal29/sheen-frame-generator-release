@@ -6,15 +6,15 @@
   "SHN-X6BX-ZCBT": "active"
  },
  "release": {
-  "version": "2026.12.03-1611",
-  "url": "https://raw.githubusercontent.com/SSibal29/sheen-frame-generator-release/download/SheenFrameGenerator-2026.12.03-1611.zip",
-  "sha256": "187ea1883a39e9e44853b30b51f60c0ac9b5981857bb954746e3183bcccb0d45",
+  "version": "2026.12.03-1833",
+  "url": "https://raw.githubusercontent.com/SSibal29/sheen-frame-generator-release/download/SheenFrameGenerator-2026.12.03-1833.zip",
+  "sha256": "dd77c896ba2e8f013a227fd7e7f0878d3d52ae55edb9ec4dde801adbc6760f12",
   "mode": "auto",
   "targets": "all",
-  "sent": "2026-12-03 16:18",
-  "size": 82342545
+  "sent": "2026-12-09 14:17",
+  "size": 79532360
  },
- "updated": "2026-12-03 16:19",
+ "updated": "2026-12-09 14:17",
  "feedback": {
   "repo": "SSibal29/sheen-feedback",
   "key": "_YyW3pSV3hK_38COWJnJRFfMSwsAqK8rsj4FsTppeioeZaTXZ2UsOaPy0nvYoBTBO-35Se2aA9wjNMP7hBWV1nwjv5gAux_W_RU3XiNMqQOZ_aE4ay_fT78IwEyi"
