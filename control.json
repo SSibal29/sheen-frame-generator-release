@@ -7,15 +7,15 @@
   "SHN-NM4W-ZD2T": "active"
  },
  "release": {
-  "version": "2026.12.14-1523",
-  "url": "https://raw.githubusercontent.com/SSibal29/sheen-frame-generator-release/download/SheenFrameGenerator-2026.12.14-1523.zip",
-  "sha256": "8a5714caa5adbf356737ef362250de7bea69f1a16923d13923d4d0ceb561ad37",
+  "version": "2026.12.14-1656",
+  "url": "https://raw.githubusercontent.com/SSibal29/sheen-frame-generator-release/download/SheenFrameGenerator-2026.12.14-1656.zip",
+  "sha256": "0b26cdcf2b7eb272c19ce4c8a3c7886b0636befb6e13cd74cf92d04a1673c7d1",
   "mode": "auto",
   "targets": "all",
-  "sent": "2026-12-14 15:33",
-  "size": 82054130
+  "sent": "2026-12-14 17:47",
+  "size": 82106094
  },
- "updated": "2026-12-14 15:35",
+ "updated": "2026-12-14 17:47",
  "feedback": {
   "repo": "SSibal29/sheen-feedback",
   "key": "_YyW3pSV3hK_38COWJnJRFfMSwsAqK8rsj4FsTppeioeZaTXZ2UsOaPy0nvYoBTBO-35Se2aA9wjNMP7hBWV1nwjv5gAux_W_RU3XiNMqQOZ_aE4ay_fT78IwEyi"
